@@ -1,0 +1,30 @@
+.not-found-page {
+  padding-top: calc(var(--header-height) + 84px);
+  padding-bottom: 104px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.not-found-code {
+  font-family: var(--font-display);
+  font-size: clamp(4rem, 12vw, 7rem);
+  font-weight: 800;
+  line-height: 1;
+  color: var(--accent-electric);
+  letter-spacing: -0.04em;
+}
+
+.not-found-page p {
+  color: var(--text-secondary);
+  max-width: 400px;
+}
+
+.not-found-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 8px;
+}

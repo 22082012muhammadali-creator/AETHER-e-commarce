@@ -1,0 +1,56 @@
+@keyframes shimmerSlide {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.skeleton-box {
+  background: linear-gradient(
+    90deg,
+    rgba(21, 28, 43, 0.9) 25%,
+    rgba(35, 48, 74, 0.85) 50%,
+    rgba(21, 28, 43, 0.9) 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmerSlide 1.6s infinite linear;
+  border-radius: var(--radius-sm);
+}
+
+@keyframes subtlePulse {
+  0%,
+  100% {
+    opacity: 0.65;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+.pulse-dot {
+  animation: subtlePulse 2.4s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skeleton-box,
+  .pulse-dot {
+    animation: none;
+  }
+
+  .product-card:hover,
+  .category-card:hover,
+  .hero-spotlight-card:hover,
+  .social-btn:hover,
+  .category-card:hover .category-image-wrap img,
+  .product-card:hover .product-image-link img,
+  .hero-media-frame:hover .hero-image,
+  .category-card:hover .category-arrow {
+    transform: none;
+  }
+
+  .trending-track {
+    scroll-behavior: auto;
+  }
+}
